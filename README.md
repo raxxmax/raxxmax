@@ -8,9 +8,8 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=raxxmax&label=👁️ Profile Views&color=6C63FF&style=for-the-badge" />
 
-<br/><br/>
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-sharma-582101380/)
 [![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raxxmax)
